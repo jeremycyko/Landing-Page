@@ -119,7 +119,7 @@ a {
 .image-container img {
     width: 100%;
     max-width: 450px;
-    border: 2px solid #3882F6
+    border: 2px solid #3882F6;
     height: auto;
     border-radius: 0.5em;
     object-fit: cover;
@@ -133,7 +133,7 @@ a {
     flex-direction: column;
 }
 
-img {
+.set img {
     border: 3.5px solid #3882F6;
     border-radius: 10px;
     width: 100%;
